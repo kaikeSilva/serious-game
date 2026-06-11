@@ -1,6 +1,7 @@
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-m 'not display'"
+pythonpath = ["."]
 markers = [
     "display: testes que abrem janela ou usam GPU (rode com: pytest -m display)",
 ]

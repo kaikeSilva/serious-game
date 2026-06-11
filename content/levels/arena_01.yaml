@@ -1,0 +1,17 @@
+id: arena_01
+display_name: Arena 01
+arena:
+  size: [20.0, 20.0]
+  floor_color: "#4a4f57"
+player_start: [0.0, 0.0, -7.0]
+player_facing_deg: 0.0
+spawns:
+  - enemy: fiscal
+    pos: [0.0, 0.0, 4.0]
+    facing_deg: 180.0
+  - enemy: fiscal
+    pos: [-3.0, 0.0, 6.0]
+    facing_deg: 200.0
+  - enemy: fiscal
+    pos: [3.0, 0.0, 6.0]
+    facing_deg: 160.0

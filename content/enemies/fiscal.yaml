@@ -1,0 +1,5 @@
+id: fiscal
+display_name: Fiscal
+model: fiscal
+behavior: idle
+scale: 1.0
